@@ -25,13 +25,6 @@ Master's student in **Next-Generation Electronic Information Technology** at **Z
 
 * **OceanGraph** — Marine Science Knowledge Graph Research Workflow (Knowledge Retrieval & Report Generation)  
   [[GitHub]](https://github.com/OceanGPT/OceanGraph) | [[Demo]](http://111.228.56.206:8688/)
-
-* **Context-Gated RankMixer** — Multimodal Short-Video Ranking System  
-  Built a leakage-free online learning framework with 3-layer RQ-VAE semantic IDs and Context-Gated RankMixer-FGMoE on the WeChat Big Data Challenge dataset (7.31M logs).
-
-* **MiniOneRec** — Generative Recommendation System with Discrete Semantic Indexing  
-  Implemented hierarchical RQ-VAE codebook updates, SID–Language bidirectional alignment, Trie-constrained beam search, and GRPO ranking alignment.
-
 ---
 
 ### 🛠️ Tech Stack
