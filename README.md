@@ -1,6 +1,6 @@
 ### Hi there, I'm Yu Zheng (郑昱) 👋
 
-Master's student in **Next-Generation Electronic Information Technology** at **Zhejiang University (ZJU)**, previously B.Eng. in Electronic Information Engineering at **Tianjin University (TJU)** (Top 3%).
+Master's student in **Next-Generation Electronic Information Technology** at **Zhejiang University (ZJU)**.
 
 - 🔬 **Research Interests:** Generative Recommendation Systems, LLM Post-Training (SFT / DPO / GRPO), Multimodal Diffusion & Vision-Language Tuning
 - 📫 **Contact:** [yu_zheng@zju.edu.cn](mailto:yu_zheng@zju.edu.cn)
